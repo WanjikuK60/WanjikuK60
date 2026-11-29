@@ -33,7 +33,6 @@
 </p>
 <p align="center">
   <a href="https://wanjikuk60.github.io/quicknotes-app/"><img src="assets/projects/quicknotes.svg?v=glitter" alt="QuickNotes: live site" width="49%"/></a>
-  <a href="https://wanjikuk60.github.io/Chat-Cartographer/"><img src="assets/projects/chat-cartographer.svg?v=glitter" alt="Chat Cartographer: live site" width="49%"/></a>
 </p>
 
 <p align="center"><sub>Click a card to open its live site · Source code: <a href="https://github.com/WanjikuK60/AZ-900-Study-Buddy">AZ-900 Study Buddy</a> · <a href="https://github.com/WanjikuK60/savannah-loan-system">Savannah Loan System</a> · <a href="https://github.com/WanjikuK60/Kiroween">The Haunted Portfolio</a> · <a href="https://github.com/WanjikuK60/northstar-day1-webhook">NorthStar Webhook</a> · <a href="https://github.com/WanjikuK60/quicknotes-system-design">QuickNotes System Design</a> · <a href="https://github.com/WanjikuK60/Solstice-Kiosk">Solstice Kiosk</a> · <a href="https://github.com/WanjikuK60/quicknotes-app">QuickNotes</a> · <a href="https://github.com/WanjikuK60/Chat-Cartographer">Chat Cartographer</a></sub></p>

@@ -20,7 +20,6 @@ PROJECTS = [
     ("system-design", "QuickNotes System Design", "A notes service designed for 1 million users: REST API, PostgreSQL model and scalable architecture.", ["System design", "PostgreSQL", "REST"], ("#3a1650", "#8c2f6a")),
     ("solstice", "Solstice Kiosk", "An event check-in kiosk that swaps polling for an asynchronous webhook flow.", ["Python", "FastAPI", "Webhooks"], ("#b8326a", "#ef6a55")),
     ("quicknotes", "QuickNotes", "A fast notes app with categories, search and local saving, usable by keyboard and screen reader.", ["JavaScript", "CSS", "Accessibility"], ("#d9533f", "#f28a4c")),
-    ("chat-cartographer", "Chat Cartographer", "A Twitch chat overlay that maps viewer theories, discoveries and running jokes.", ["JavaScript", "Twitch", "Overlay"], ("#2a0f36", "#7a2d8a")),
 ]
 
 
@@ -55,10 +54,6 @@ ART = {
                   f'<rect x="10" y="12" width="56" height="12" rx="6" {ACC}/>'
                   + "".join(f'<rect x="18" y="{34 + i * 12}" width="{40 - (i % 2) * 12}" height="4" rx="2" fill="#c2396d" fill-opacity="0.7"/>' for i in range(5)) +
                   f'<g transform="rotate(35 72 70)"><rect x="66" y="30" width="12" height="62" rx="3" {ACC}/><path d="M66 92 h12 l-6 12 z" fill="#1c0826"/></g>',
-    "chat-cartographer": f'<path d="M8 14 h 58 a8 8 0 0 1 8 8 v 30 a8 8 0 0 1 -8 8 h -34 l -14 12 v -12 h -10 a8 8 0 0 1 -8 -8 v -30 a8 8 0 0 1 8 -8 z" {W} fill-opacity="0.92"/>'
-                         + "".join(f'<circle cx="{24 + i * 14}" cy="37" r="4" fill="#7a2d8a"/>' for i in range(3)) +
-                         f'<path d="M66 66 a16 16 0 0 1 16 16 c 0 12 -16 28 -16 28 s -16 -16 -16 -28 a16 16 0 0 1 16 -16 z" {ACC}/>'
-                         f'<circle cx="66" cy="82" r="6" fill="#2a0f36"/>',
 }
 
 ACACIA = (
